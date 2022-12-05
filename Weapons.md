@@ -1,3 +1,3 @@
 Hier volgt de documentatie voor weapons.
 
-* Shoot mechanic
+- Shoot mechanic
