@@ -1,6 +1,6 @@
 Hier volgt de documentatie van XR-Hands
 
-###waar bestaat de XR-hands uit, en hoe ga je aan de slag?###
+> #waar bestaat de XR-hands uit, en hoe ga je aan de slag?#
 
 > de XR-hands bestaat uit 3 dingen
 > - **een model+texture maps**
