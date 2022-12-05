@@ -1,3 +1,0 @@
--Functioneel ontwerp
-
--Technisch ontwerp
