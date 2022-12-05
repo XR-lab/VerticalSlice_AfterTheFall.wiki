@@ -7,13 +7,13 @@ Hier volgt de documentatie van XR-Hands
 >> je hebt een mesh low poly gemaakt en vervolgens moet je je high poly mesh gebaked hebben zodat alle informatie van je high poly mesh daarin staat. daarna kan je jou low poly mesh met de maps importeren naar unreal of unity
 >> **de maps die je nodig hebt zijn je normalmaps en colormaps!**
 >>
->>> - **animaties+skeleton**
->>> we hebben voor de basic XR-handen in totaal 5 animaties met een rig en skeleton nodig en dat zijn:
->> - 1.idle
->> - 2.index curl
->> - 3.point
->> - 4.thumb up
->> - 5.grasp
+>> - **animaties+skeleton**
+>> we hebben voor de basic XR-handen in totaal 5 animaties met een rig en skeleton nodig en dat zijn:
+>>> - 1.idle
+>>> - 2.index curl
+>>> - 3.point
+>>> - 4.thumb up
+>>> - 5.grasp
 >
 >
 >
