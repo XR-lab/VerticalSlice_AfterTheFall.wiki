@@ -9,11 +9,11 @@ Hier volgt de documentatie van XR-Hands
 >>
 >> - **animaties+skeleton**
 >>> we hebben voor de basic XR-handen in totaal 5 animaties met een rig en skeleton nodig en dat zijn:
->> -1.idle
->> -2.index curl
->> -3.point
->> -4.thumb up
->> -5.grasp
+>> - 1.idle
+>> - 2.index curl
+>> - 3.point
+>> - 4.thumb up
+>> - 5.grasp
 >
 >
 >
