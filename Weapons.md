@@ -1,5 +1,5 @@
 Hier volgt de documentatie voor weapons.
 
- # > blockquote Shoot mechanic
+ # > Shoot mechanic
 
-# > blockquote Reload mechanic
+# > Reload mechanic
