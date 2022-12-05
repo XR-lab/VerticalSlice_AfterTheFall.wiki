@@ -1,26 +1,26 @@
-Hier volgt de documentatie van XR-Hands
+Hier volgt de documentatie van XR-Hands.
 
-> **waar bestaat de XR-hands uit, en hoe ga je aan de slag?**
+> **Waar bestaan de XR-Handen uit, En hoe ga je aan de slag?**
 > ------------------------------------------------
->> de XR-hands bestaat uit 3 dingen
->> - **een model+texture maps**
+>> De XR-Handen bestaat uit 3 dingen.
+>> - **Een model + Texture maps.**
 >>
->> je hebt een mesh low poly gemaakt en vervolgens moet je je high poly mesh gebaked hebben zodat alle informatie van je high poly mesh daarin staat. daarna kan je jou low poly mesh met de maps importeren naar unreal of unity
->> **de maps die je nodig hebt zijn je normalmaps en colormaps!**
+>> Je hebt een mesh lowpoly gemaakt en vervolgens moet je je highpoly mesh gebaked hebben, zodat alle informatie van je highpoly mesh daarin staat. Daarna kan je jou lowpoly mesh met de maps importeren naar Unreal of Unity.
+>> **De maps die je nodig hebt zijn je normalmaps en colormaps!**
 >>
 >>
->> - **animaties+skeleton**
->> we hebben voor de basic XR-handen in totaal 5 animaties met een rig en skeleton nodig en dat zijn:
->> - 1.idle
->> - 2.index curl
->> - 3.point
->> - 4.thumb up
->> - 5.grasp
+>> - **Animaties+Skeleton.**
+>> We hebben voor de basic XR-handen in totaal 5 animaties met een rig en skeleton nodig en dat zijn:
+>> - 1.Idle
+>> - 2.Index curl
+>> - 3.Point
+>> - 4.Thumb up
+>> - 5.Grasp
 >
 >
 >
-**(work in progess)**
-> - **een coding voor alle informatie en acties**
+**(Work in progess)**
+> - **Een coding voor alle informatie en acties**
 >"in de AnimGraph van de handen kunnen animaties worden aangepast. In de VRPawn zijn eventgraphs zijn de code die word aangeroepen wanneer je dingen met je handen doet. zoals schieten"
 
 
