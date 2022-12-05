@@ -1,3 +1,5 @@
 Hier volgt de documentatie voor weapons.
 
- # Shoot mechanic
+ # **bold text** Shoot mechanic
+
+# **bold text** Reload mechanic
