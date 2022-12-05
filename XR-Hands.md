@@ -4,6 +4,7 @@ Hier volgt de documentatie van XR-Hands
 > ------------------------------------------------
 >> de XR-hands bestaat uit 3 dingen
 >> - **een model+texture maps**
+>>
 >> je hebt een mesh low poly gemaakt en vervolgens moet je je high poly mesh gebaked hebben zodat alle informatie van je high poly mesh daarin staat. daarna kan je jou low poly mesh met de maps importeren naar unreal of unity
 >> **de maps die je nodig hebt zijn je normalmaps en colormaps!**
 >>
