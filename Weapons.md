@@ -1,5 +1,5 @@
 Hier volgt de documentatie voor weapons.
 
- # **bold text** *italicized text* Shoot mechanic
+ # *italicized bold text* Shoot mechanic
 
-# **bold text** *italicized text* Reload mechanic
+# *italicized bold text* Reload mechanic
