@@ -28,7 +28,7 @@ Hier volgt de documentatie van XR-Hands.
 >
 >
 >> **Wat gebeurt er verder in de engine?**  
-> In de `AnimGraph` (In unreal) van de handen kunnen animaties worden aangepast. In de `VRPawn` zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
+> In de AnimGraph `(In unreal)` van de handen kunnen animaties worden aangepast. In de `VRPawn` zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
 > De handen hebben de 5 animaties nodig, Die gehaltes hebben die door de controller worden aangepast, Zodat het uitgerekent kan worden welke positie de handen moeten nemen, Wanneer de speler een actie uitvoert.
 
 
