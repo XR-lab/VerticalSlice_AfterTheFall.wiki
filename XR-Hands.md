@@ -23,7 +23,9 @@ Hier volgt de documentatie van XR-Hands.
 > **wat moet je doen in unreal engine?**
 > ----
 > import je model met de rig, skeleton, en texture maps.
-> ga naar de map waar de blue print van de standard xr-hand models in staan en vervang de model van de engine met die van jou __zorg wel dat er een rig op die van jou zit__
+> ga naar de map waar de blue print van de standard xr-hand models in staan en vervang de model van de engine met die van jou _zorg wel dat er een rig op die van jou zit_
+>
+>
 > in de `AnimGraph` (in unreal) van de handen kunnen animaties worden aangepast. In de `VRPawn` zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
 > de handen hebben de 5 animaties nodig, die gehaltes hebben die door de controller worden aangepast, zodat het uitgerekent kan worden welke positie de handen moeten nemen, wanneer de speler een actie uitvoert.
 
