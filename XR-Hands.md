@@ -22,6 +22,7 @@ Hier volgt de documentatie van XR-Hands.
 >
 **(Work in progess)**
 > - **Een coding voor alle informatie en acties**
->"in de AnimGraph van de handen kunnen animaties worden aangepast. In de VRPawn zijn eventgraphs zijn de code die word aangeroepen wanneer je dingen met je handen doet. zoals schieten"
+> in de `AnimGraph` (in unreal) van de handen kunnen animaties worden aangepast. In de **VRPawn** zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
+> 
 
 
