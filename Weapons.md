@@ -12,5 +12,8 @@ When the bumper trigger is pressed the Shoot Raycast, Play Haptic Effect and muz
 ![Flow chart Gun](https://user-images.githubusercontent.com/78420365/205908401-fa43a2ce-19aa-4b77-b5b1-90d3b6a4a525.png)
 
 # *Reload mechanic*
+> *Functioneel ontwerp*
+
+> *Technisch ontwerp*
 
 # *Steady aim mechanic*
