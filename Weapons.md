@@ -3,7 +3,7 @@ Hier volgt de documentatie voor weapons.
 # *Shoot mechanic*
 > *Functioneel ontwerp*
 
-When the player is shooting there is a dot drawn at the spot where the bullet will hit aka the ray cast. When the bumper trigger is pressed there is haptic feedback given back in the controller to the player that he shot a bullet this takes ammo away from you magazine inside of the gun. If your magazine is empty then the player can't shoot anymore.
+When the player is shooting there is a dot drawn at the spot where the bullet will hit aka the ray cast. When the bumper trigger is pressed there is haptic feedback given back in the controller to the player that they shot a bullet. This takes ammo away from you magazine inside of the gun. If your magazine is empty then the player can't shoot anymore.
 
 > *Technisch ontwerp*
 
