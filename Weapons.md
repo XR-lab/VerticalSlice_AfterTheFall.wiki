@@ -7,6 +7,7 @@ When the player is shooting there is a dot drawn at the spot where the bullet wi
 
 > *Technisch ontwerp*
 
+When the bumper trigger is pressed the method shoot is called upon to shoot a raycast from the muzzle location  
   
 
 # *Reload mechanic*
