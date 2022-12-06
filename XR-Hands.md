@@ -21,15 +21,14 @@ Hier volgt de documentatie van XR-Hands.
 >> 4. Thumb up
 >> 5. Grasp
 >
-> **wat moet je doen in unreal engine?**
+> **Wat moet je doen in unreal engine?**
 > ----
-> import je model met de **rig**, **skeleton**, en **texture maps**.
-> ga naar de map waar de blueprints van de standard xr-hand models in staan en vervang de model van de engine met die van jou **zorg wel dat er een rig op die van jou zit voordat je hem vervangt!**
-> ga naar de project settings en dan naar inputs om 
+> Import je model met de **Rig**, **skeleton**, en **Texture maps**.
+> Ga naar de map waar de blueprints van de standard XR-hand models in staan en vervang de model van de engine met die van jou **Zorg wel dat er een rig op die van jou zit voordat je hem vervangt!**
 >
 >
->> **wat gebeurt er verder in de engine?**  
-> in de `AnimGraph` (in unreal) van de handen kunnen animaties worden aangepast. In de `VRPawn` zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
-> de handen hebben de 5 animaties nodig, die gehaltes hebben die door de controller worden aangepast, zodat het uitgerekent kan worden welke positie de handen moeten nemen, wanneer de speler een actie uitvoert.
+>> **Wat gebeurt er verder in de engine?**  
+> In de `AnimGraph` (In unreal) van de handen kunnen animaties worden aangepast. In de `VRPawn` zijn er events die worden aangeroepen wanneer je verschillende dingen doet met je handen/controllers.
+> De handen hebben de 5 animaties nodig, Die gehaltes hebben die door de controller worden aangepast, Zodat het uitgerekent kan worden welke positie de handen moeten nemen, Wanneer de speler een actie uitvoert.
 
 
