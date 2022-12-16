@@ -1,5 +1,6 @@
 # Pickup Objects
 > *Functioneel ontwerp*
+
 When the player is close to an object an indicator appears around the object, it gives a small description of the item. 
 When the middle finger button is pressed the object moves quickly to the hand.
 
