@@ -17,3 +17,25 @@ When the bumper trigger is pressed the Shoot Raycast, Play Haptic Effect and muz
 > *Technisch ontwerp*
 
 # *Steady aim mechanic*
+
+# *Reload Sound Effect*
+
+> *Functional Design*
+
+The audio reload system is needed for the gun to immerse the player more into the world and create the illusion that he/she is actually handling an actual gun. This functionality allows for unique sounds to be heard when the player is reloading and thereby advances through the stages of the reload process.
+
+> *Technical Design*
+
+### Play Reload Sound
+The `Play Reload Sound` function has 1 integer parameter, called `Reload Stage`, that is converted from an enum to an integer.
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/208393689-44defd0f-559d-4d5e-bd6c-9d64affad301.png)
+
+This staging system is used so that the MetaSound file knows what sound to play from a given sound effects array.
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/208393777-c6cdda63-b08c-42e7-9952-bf3c7851aa14.png)
+![afbeelding](https://user-images.githubusercontent.com/78432932/208394010-4647f405-c9d2-4400-a3cf-4cf6e0de87ea.png)
+
+The developer only needs to set the `ReloadStage` enum for every possible action described in each state and the sound will be played accordingly.
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/208390558-5346fdb3-ee80-47a3-838c-3f3d36230f8f.png)
