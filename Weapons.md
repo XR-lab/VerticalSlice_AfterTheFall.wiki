@@ -17,6 +17,9 @@ When the bumper trigger is pressed the Shoot Raycast, Play Haptic Effect and muz
 > *Technisch ontwerp*
 
 # *Steady aim mechanic*
+> *Functioneel ontwerp*
+
+> *Technisch ontwerp*
 
 # *Reload Sound Effect*
 
