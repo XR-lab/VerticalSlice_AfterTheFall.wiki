@@ -36,7 +36,7 @@ The `Play Reload Sound` function has 1 integer parameter, called `Reload Stage`,
 
 This staging system is used so that the MetaSound file knows what sound to play from a given sound effects array.
 
-![afbeelding](https://user-images.githubusercontent.com/78432932/208393777-c6cdda63-b08c-42e7-9952-bf3c7851aa14.png)
+![afbeelding](https://user-images.githubusercontent.com/78432932/208439994-cc94732b-9861-46ff-9eb3-7a53bbd10fb1.png)
 ![afbeelding](https://user-images.githubusercontent.com/78432932/208394010-4647f405-c9d2-4400-a3cf-4cf6e0de87ea.png)
 
 The developer only needs to set the `ReloadStage` enum for every possible action described in each state and the sound will be played accordingly.
