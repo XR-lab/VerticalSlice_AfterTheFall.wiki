@@ -42,3 +42,45 @@ This staging system is used so that the MetaSound file knows what sound to play 
 The developer only needs to set the `ReloadStage` enum for every possible action described in each state and the sound will be played accordingly.
 
 ![afbeelding](https://user-images.githubusercontent.com/78432932/208390558-5346fdb3-ee80-47a3-838c-3f3d36230f8f.png)
+
+# *Grenade Detonation Sound Effect*
+
+> *Functional Design*
+
+The grenade detonation sound effect is needed to warn the player that this item is activated and is going to explode.
+
+> *Technical Design*
+
+The `BP_GrenadeSFX_Component` & `MS_GrenadeSound` need to be applied to the object you are considering a grenade
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/211514716-f7bedd0a-25ee-4982-9a91-35783ad7ef99.png)
+
+### Setup Event
+
+The "Setup Event" is a function that needs to be called, for only 1 tick, as this will apply the given settings to your grenade. Before the detonation sound effect begins playing.
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/211565439-e7c7b82e-b41f-4e4c-a7a1-9ac718436f3e.png)
+
+This function has 5 parameters;
+- `Activate Grenade : boolean` = Used to set the state of the grenade, if this is true the grenade will go off 
+- `Total Beeps Before Detonation : integer` = Used to set the amount of beeps the player will hear before the accelerated beeping sound effect is heard
+- `Delay Between Beep : float` =  Is the time between 2 beeps, this is based on seconds
+- `Detonation Delay Degrade Rate : float` = Used as a way to subtract a fixed amount of time from the delay, this is used to give the beeping an accelerating sound effect. 1.0 = No time is lost between each beep --> 0.0 = All time is lost between each beep.
+- `Meta Sound Source : Audio Parameter Controller Interface Interface` = Used to call the `MS_GrenadeSound` component so that a sound can be heard upon interaction with the grenade
+
+### Play Grenade Detonation
+
+The 'Play Grenade Detonation' is a function that needs to be called every frame as this will perform the detonation sound effect over time.
+!DO NOTE: This function will only work if you've previously set the values of `Setup Event`!
+
+![afbeelding](https://user-images.githubusercontent.com/78432932/211571034-db42c938-bc98-4541-8ef4-966744233a59.png)
+
+This function has only 1 parameter;
+- `Delta Seconds : float` = Used to keep track of the delta seconds, this value is then used to for calculating when using time. 
+
+This function also has only 1 output parameter;
+- `Exploded : boolean` = Outputs a true if the detonation event has been completed
+
+
+
+
