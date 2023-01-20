@@ -21,5 +21,6 @@ If the player picks up a magazine, the `AmmoBoxMagazine` will be set on false on
 
 After the delay ended the box checks on each of the magazines if `AmmoBoxMagazine` is true or false. If it is true on that magazine it will be destroyed, but is it false that magazine will not be destroyed. After the check the ammo box will close and the collision on the `lock collider` will be turned on again.
 
+*(Foto van de code van wat er gebeurd als de delay afgelopen is)*
 
 
