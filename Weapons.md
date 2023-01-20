@@ -23,7 +23,7 @@ When player shoots it checks for the ammo amount currently in the magazine and d
 
 The player can eject the magazine if its empty or not with the A button.
 When the player ejects the magazine it is thrown out of the magazine spot with activating physics and collision.
-The magazine that is ejected can't be picked up anymore. And the collision box that checks for reloading of the magazine is then activating again.
+The magazine that is ejected can't be picked up anymore. And the collision box that checks for reloading of the magazine is then activated again.
 
 ![Ejecting old empty magazine](https://user-images.githubusercontent.com/78420365/213670614-e23ee45c-206c-43c6-8791-cff34b16ef6f.jpg)
 
