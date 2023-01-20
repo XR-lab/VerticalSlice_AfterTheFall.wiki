@@ -22,11 +22,17 @@ When player shoots it checks for the ammo amount currently in the magazine and d
 ![Decrease ammo magazine](https://user-images.githubusercontent.com/78420365/213669225-e62f1a61-9876-4cc5-908a-95bff3f2a04a.jpg)
 
 The player can eject the magazine if its empty or not with the A button.
-When the player ejects the magazine it is throws out of the magazine spot with activating physics and collision.
-The magazine that is ejected can't be picked up anymore.
+When the player ejects the magazine it is thrown out of the magazine spot with activating physics and collision.
+The magazine that is ejected can't be picked up anymore. And the collision box that checks for reloading of the magazine is then activating again.
 
 ![Ejecting old empty magazine](https://user-images.githubusercontent.com/78420365/213670614-e23ee45c-206c-43c6-8791-cff34b16ef6f.jpg)
 
+When player picks up new magazine and tries to reload gun by bringing the new magazine to the magazine spot. The collision box checks for a beginning overlap with the current object which is the magazine. When it has a overlap the old magazine will be deleted out of your hand with a destroy actor function and a new magazine will be spawned into the magazine location with a spawn actor function on the gun. at the end of the cycle when the new magazine is put into the magazine spot the collision of the collision box is turned off.
+
+![spawn new magazine into magazine spot](https://user-images.githubusercontent.com/78420365/213674087-ec03b3d8-d990-4b6f-b575-
+27aa3d54432c.jpg)
+
+![reloading with check collision](https://user-images.githubusercontent.com/78420365/213674149-cf5fb302-8e57-4620-b473-535df8dabbe5.jpg)
 
 # *Reload Sound Effect*
 
