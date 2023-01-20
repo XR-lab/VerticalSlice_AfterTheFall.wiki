@@ -1,6 +1,8 @@
-Hier volgt de documentatie voor de ammo crate.
+Hier volgt de documentatie voor de ammo box.
 
-# *Open the ammo crate*
+# *Ammo box mechanic*
 > *Functioneel ontwerp*
 
-When the player shoots on the lock or he hits the lock with the gun, the ammo crate wil open. If the crate is open 2 magazines will spawn  
+When the player shoots on the lock or hits the lock with the gun, the ammo box wil open. If the ammo box is open 2 magazines will spawn and the player can grab them. After a x amount of time the ammo box will close and the player can open it again.  
+
+> *Technical ontwerp* 
