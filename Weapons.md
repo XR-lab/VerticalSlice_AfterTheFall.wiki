@@ -1,22 +1,23 @@
 Hier volgt de documentatie voor weapons.
 
-# *Shoot mechanic*
-> *Functioneel ontwerp*
+# Pistol
+## Shoot mechanic
+## Functioneel ontwerp
 
 When the player is shooting there is a dot drawn at the spot where the bullet will hit aka the ray cast. When the bumper trigger is pressed there is haptic feedback given back in the controller to the player that they shot a bullet. This takes ammo away from you magazine inside of the gun. If your magazine is empty then the player can't shoot anymore.
 
-> *Technisch ontwerp*
+### Technisch ontwerp
 
 When the bumper trigger is pressed the Shoot Raycast, Play Haptic Effect and muzzle fire particle are called upon. This makes it possible to shoot a straight raycast line from the muzzle location until it hits a collider. While also giving back haptic feedback and the muzzle fire particle effect to give the feeling and impression like your firing a real gun.
 
 ![Flow chart Gun](https://user-images.githubusercontent.com/78420365/205908401-fa43a2ce-19aa-4b77-b5b1-90d3b6a4a525.png)
 
-# *Reload mechanic*
-> *Functioneel ontwerp*
+## Reload mechanic 
+### Functioneel ontwerp 
 
 When the player shoots with the pistols he can shoot x amount of times depending on the magazine size. When the magazine is empty the player can eject it so that he can put in a new magazine with ammo.
 
-> *Technisch ontwerp*
+### Technisch ontwerp
 
 When player is shooting with the guns the ammo becomes emptier every time the player shoots.
 When player shoots it checks for the ammo amount currently in the magazine and decreases it when player shoots.
@@ -35,15 +36,15 @@ When player picks up new magazine and tries to reload gun by bringing the new ma
 
 ![reloading with check collision](https://user-images.githubusercontent.com/78420365/213674149-cf5fb302-8e57-4620-b473-535df8dabbe5.jpg)
 
-# *Reload Sound Effect*
+## Reload Sound Effect
 
-> *Functional Design*
+### Functional Design
 
 The audio reload system is needed for the gun to immerse the player more into the world and create the illusion that he/she is actually handling an actual gun. This functionality allows for unique sounds to be heard when the player is reloading and thereby advances through the stages of the reload process.
 
-> *Technical Design*
+### Technical Design
 
-### Play Reload Sound
+#### Play Reload Sound
 The `Play Reload Sound` function has 1 integer parameter, called `Reload Stage`, that is converted from an enum to an integer.
 
 ![afbeelding](https://user-images.githubusercontent.com/78432932/208393689-44defd0f-559d-4d5e-bd6c-9d64affad301.png)
@@ -57,13 +58,14 @@ The developer only needs to set the `ReloadStage` enum for every possible action
 
 ![afbeelding](https://user-images.githubusercontent.com/78432932/208390558-5346fdb3-ee80-47a3-838c-3f3d36230f8f.png)
 
-# *Grenade Detonation Sound Effect*
+# Grenade
+## Grenade Detonation Sound Effect
 
-> *Functional Design*
+### Functional Design
 
 The grenade detonation sound effect is needed to warn the player that this item is activated and is going to explode.
 
-> *Technical Design*
+### Technical Design
 
 The `BP_GrenadeSFX_Component` & `MS_GrenadeSound` need to be applied to the object you are considering a grenade
 
@@ -82,7 +84,7 @@ This function has 5 parameters;
 - `Detonation Delay Degrade Rate : float` = Used as a way to subtract a fixed amount of time from the delay, this is used to give the beeping an accelerating sound effect. 1.0 = No time is lost between each beep --> 0.0 = All time is lost between each beep.
 - `Meta Sound Source : Audio Parameter Controller Interface Interface` = Used to call the `MS_GrenadeSound` component so that a sound can be heard upon interaction with the grenade
 
-### Play Grenade Detonation
+## Play Grenade Detonation
 
 The 'Play Grenade Detonation' is a function that needs to be called every frame as this will perform the detonation sound effect over time.
 !DO NOTE: This function will only work if you've previously set the values of `Setup Event`!
