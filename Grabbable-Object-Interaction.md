@@ -14,9 +14,9 @@ When the middle finger button is pressed the object moves quickly to the hand.
 >indicator you can pick up an item in the vertical slice: </br>
 ![image](https://user-images.githubusercontent.com/91535051/213674957-89030210-db2a-4fe9-b544-5eff057ee7e2.png)
 
-</br>
-
 > *Technisch ontwerp*
+
+##
 
 ## Find Closest Object Near Raycast
 
