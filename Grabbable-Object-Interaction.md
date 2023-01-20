@@ -32,5 +32,5 @@ The position of the object is snapped to the position of the hand and the variab
 At the transform of the closest object an outline is spawned which is destroyed when the raycast is pointed at another object or at nothing.
 
 ## Flowchart
-a simplified flowchart of how the system works
+a simplified flowchart of how the system works:
 ![mermaid-diagram-2023-01-20-131453](https://user-images.githubusercontent.com/91535051/213692964-efeaf606-94c1-40e3-a2df-027339eca69d.png)
