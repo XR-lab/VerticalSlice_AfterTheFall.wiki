@@ -13,13 +13,13 @@ When the bumper trigger is pressed the Shoot Raycast, Play Haptic Effect and muz
 
 # *Reload mechanic*
 > *Functioneel ontwerp*
+When the player shoots with the pistols he can shoot x amount of times depending on the magazine size. When the magazine is empty the player can eject it so that he can put in a new magazine with ammo.
 
 > *Technisch ontwerp*
+When player is shooting with the guns the ammo becomes emptier every time the player shoots.
+When player shoots it checks for the ammo amount currently in the magazine and decreases it when player shoots.
+![Decrease ammo magazine](https://user-images.githubusercontent.com/78420365/213669225-e62f1a61-9876-4cc5-908a-95bff3f2a04a.jpg)
 
-# *Steady aim mechanic*
-> *Functioneel ontwerp*
-
-> *Technisch ontwerp*
 
 # *Reload Sound Effect*
 
