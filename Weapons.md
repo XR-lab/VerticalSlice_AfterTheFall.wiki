@@ -29,8 +29,7 @@ The magazine that is ejected can't be picked up anymore. And the collision box t
 
 When player picks up new magazine and tries to reload gun by bringing the new magazine to the magazine spot. The collision box checks for a beginning overlap with the current object which is the magazine. When it has a overlap the old magazine will be deleted out of your hand with a destroy actor function and a new magazine will be spawned into the magazine location with a spawn actor function on the gun. at the end of the cycle when the new magazine is put into the magazine spot the collision of the collision box is turned off.
 
-![spawn new magazine into magazine spot](https://user-images.githubusercontent.com/78420365/213674087-ec03b3d8-d990-4b6f-b575-
-27aa3d54432c.jpg)
+![spawn new magazine into magazine spot](https://user-images.githubusercontent.com/78420365/213674087-ec03b3d8-d990-4b6f-b575-27aa3d54432c.jpg)
 
 ![reloading with check collision](https://user-images.githubusercontent.com/78420365/213674149-cf5fb302-8e57-4620-b473-535df8dabbe5.jpg)
 
