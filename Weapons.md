@@ -18,11 +18,13 @@ When the player shoots with the pistols he can shoot x amount of times depending
 > *Technisch ontwerp*
 When player is shooting with the guns the ammo becomes emptier every time the player shoots.
 When player shoots it checks for the ammo amount currently in the magazine and decreases it when player shoots.
+
 ![Decrease ammo magazine](https://user-images.githubusercontent.com/78420365/213669225-e62f1a61-9876-4cc5-908a-95bff3f2a04a.jpg)
 
 The player can eject the magazine if its empty or not with the A button.
 When the player ejects the magazine it is throws out of the magazine spot with activating physics and collision.
 The magazine that is ejected can't be picked up anymore.
+
 ![Ejecting old empty magazine](https://user-images.githubusercontent.com/78420365/213670614-e23ee45c-206c-43c6-8791-cff34b16ef6f.jpg)
 
 
