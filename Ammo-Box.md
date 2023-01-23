@@ -1,5 +1,3 @@
-Hier volgt de documentatie voor de ammo box.
-
 # *Ammo box mechanic*
 ## *Functioneel ontwerp*
 
