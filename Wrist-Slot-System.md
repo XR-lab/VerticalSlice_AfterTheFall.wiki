@@ -1,4 +1,4 @@
-### Hier volgt de documentation van de Wrist Slot System.
+### Documentation for the Wrist Slot System follows.
 
 # Functional Design
 The Wrist Slot System lets you store items behind your wrists. When you hold an object in your left hand, near your right hand, and release it. It is put into your right hand. You can take it out too. There's a vibration that indicates to you that it's in-range to be put in.
