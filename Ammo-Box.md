@@ -1,11 +1,11 @@
 Hier volgt de documentatie voor de ammo box.
 
 # *Ammo box mechanic*
-> *Functioneel ontwerp*
+## *Functioneel ontwerp*
 
 When the player shoots on the lock or hits the lock with the gun, the ammo box will open. If the ammo box is open 2 magazines will be spawned and the player can grab them. After a x amount of time the ammo box will close and the player can open it again.  
 
-> *Technisch ontwerp* 
+## *Technisch ontwerp* 
 
 If the player shoots on the ammo box, the box will calculate if the shot is in range of the `lock collider`. If the shot is in range of collider, then the ammo box will open and The `lock collider` collision will be turned off. The box also open if the player overlap the gun with the `lock collider`.
 
