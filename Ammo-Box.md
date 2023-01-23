@@ -5,7 +5,7 @@ When the player shoots on the lock or hits the lock with the gun, the ammo box w
 
 ## *Technisch ontwerp* 
 
-If the player shoots on the ammo box, the box will calculate if the shot is in range of the `lock collider`. If the shot is in range of collider, then the ammo box will open and The `lock collider` collision will be turned off. The box also open if the player overlap the gun with the `lock collider`.
+If the player shoots on the ammo box, the box will calculate if the shot is in range of the `lock collider`. The box is one mesh thats so we use a sphere collider on the lock. If the shot is in range of sphere collider, the ammo box will open and The `lock collider` collision will be turned off. The box also open if the player overlap the gun with the `lock collider`.
 
 ![CalculateShootPoint](https://user-images.githubusercontent.com/90682539/214012107-ec6a7670-5d56-406b-bf68-7a5e516966e4.png)
 
