@@ -9,3 +9,5 @@ There've been added 4 additional functions, "TakeWithLeft", "TakeWithRight", "Pu
 In the standard EVENT GRAPH, in the EVENT "EnhancedInputAction IA_Grab_Left", a node had been added to the "Started" trigger, calling "TakeWithLeft". And after releasing, "PutWithLeft" is called. The same is true for the right hand counterparts.  
   
 The function "GetGrabComponentNearMotionController" has been modified, so that items that are currently being stored in either of the hands, are ignored, and excluded out of the foreach loop. Thus they cannot be picked up by the same hand they're stored in.
+  
+For items to be stored this way, they require the AC_Storeable component. In this component, a function is called, that scales the object when it's stored, different values can be given, for the scale.
